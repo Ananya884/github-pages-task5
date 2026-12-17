@@ -19,7 +19,7 @@ Deploy a simple HTML website using GitHub Pages.
 6. Customized the page with CSS.
 
 ## Live Website
-https://YOUR-USERNAME.github.io/github-pages-task5/
+https://ananya884.github.io/github-pages-task5/
 
 ## What I Learned
 - GitHub Pages hosts static content (HTML, CSS, JS) for free.
